@@ -1,0 +1,28 @@
+{
+  "symbol": "SPORTFUNUSDT",
+  "is_active": true,
+  "areas": [
+    {
+      "key": "59fa51",
+      "type": "support",
+      "t0": 1768521600,
+      "a0": "0",
+      "b0": "0.0868021",
+      "a1": "0",
+      "b1": "0.0862397",
+      "added_at": 1768624035,
+      "removed_at": null
+    },
+    {
+      "key": "388ba8",
+      "type": "resistance",
+      "t0": 1768521600,
+      "a0": "0",
+      "b0": "0.128987",
+      "a1": "0",
+      "b1": "0.129409",
+      "added_at": 1768624035,
+      "removed_at": null
+    }
+  ]
+}

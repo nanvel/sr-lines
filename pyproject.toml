@@ -1,0 +1,16 @@
+[project]
+name = "sr-lines"
+version = "0.1.0"
+description = "Support and Resistance lines for Binance USDⓈ Futures"
+authors = [{ name = "Oleksandr Polieno", email = "oleksandr@nanvel.com" }]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.21.1",
+]
+
+[dependency-groups]
+dev = [
+    "requests>=2.32.5",
+]
